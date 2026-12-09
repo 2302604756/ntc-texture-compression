@@ -1,0 +1,4 @@
+numpy>=1.23
+Pillow>=9.1
+torch>=2.5
+torchvision>=0.20

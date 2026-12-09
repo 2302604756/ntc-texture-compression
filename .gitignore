@@ -1,0 +1,10 @@
+/.venv/
+/data/
+/output_results/
+__pycache__/
+*.py[cod]
+*.pth
+*.pt
+/.vscode/
+/.idea/
+.DS_Store
